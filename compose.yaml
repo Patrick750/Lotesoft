@@ -1,0 +1,7 @@
+﻿services:
+  lotesoft:
+    image: lotesoft
+    build:
+      context: .
+      dockerfile: Dockerfile
+
