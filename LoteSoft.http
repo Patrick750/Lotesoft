@@ -1,0 +1,11 @@
+@LoteSoft_HostAddress = http://localhost:5029
+
+GET {{LoteSoft_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{LoteSoft_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
